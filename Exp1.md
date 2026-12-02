@@ -39,9 +39,6 @@ int main() {
 
 ~~~
 Output:
-<img width="1916" height="633" alt="image" src="https://github.com/user-attachments/assets/a49796bb-b25d-43ca-8fd9-9c7c4c40b124" />
-
-<img width="352" height="285" alt="image" src="https://github.com/user-attachments/assets/f3db35d9-a6d4-4390-94b5-207178ac4673" />
 
 
 Result:
